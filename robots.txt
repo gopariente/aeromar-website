@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /SAR_3_1.xlsm
+
+Sitemap: https://aeromarnetwork.com.ar/sitemap.xml

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://aeromarnetwork.com.ar/</loc><lastmod>2026-12-12</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeromarnetwork.com.ar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeromarnetwork.com.ar/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeromarnetwork.com.ar/"/>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/sar-info</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeromarnetwork.com.ar/sar-info"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeromarnetwork.com.ar/sar-info?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeromarnetwork.com.ar/sar-info"/>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/uas-rpas</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeromarnetwork.com.ar/uas-rpas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeromarnetwork.com.ar/uas-rpas?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeromarnetwork.com.ar/uas-rpas"/>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/talento-bienestar</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeromarnetwork.com.ar/talento-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeromarnetwork.com.ar/talento-bienestar?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeromarnetwork.com.ar/talento-bienestar"/>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/briefair</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeromarnetwork.com.ar/briefair"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeromarnetwork.com.ar/briefair?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeromarnetwork.com.ar/briefair"/>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/briefboat</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeromarnetwork.com.ar/briefboat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeromarnetwork.com.ar/briefboat?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeromarnetwork.com.ar/briefboat"/>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/gestion-gar</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/gestion-cambio</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/transparencia</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://aeromarnetwork.com.ar/contacto/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority>
+  </url>
+</urlset>
