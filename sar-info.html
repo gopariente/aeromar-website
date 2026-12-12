@@ -375,6 +375,9 @@
     }
     .video-wrap { position:relative; width:100%; max-width:900px; margin:0 auto 28px; aspect-ratio:16/9; border-radius:10px; overflow:hidden; box-shadow:0 4px 18px rgba(0,0,0,.15); background:#000; }
     .video-wrap iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+    .video-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:24px; max-width:1200px; margin:0 auto 28px; }
+    .video-grid .video-wrap { margin:0; max-width:none; }
+    .video-title { font-weight:700; margin:0 0 8px; font-size:1rem; }
 </style>
 </head>
 <body>
@@ -434,8 +437,19 @@
             </div>
         </div>
 
-        <div class="video-wrap">
-            <iframe src="https://www.youtube-nocookie.com/embed/Gj8RXO8Dlsk?rel=0&amp;modestbranding=1" title="SAR App Gestión — video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="video-grid">
+            <div>
+                <p class="video-title">Primera búsqueda marítima</p>
+                <div class="video-wrap">
+                    <iframe src="https://www.youtube-nocookie.com/embed/Gj8RXO8Dlsk?rel=0&amp;modestbranding=1" title="Primera búsqueda marítima" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+            <div>
+                <p class="video-title">Segunda y tercera búsqueda</p>
+                <div class="video-wrap">
+                    <iframe src="https://www.youtube-nocookie.com/embed/GKGdqgrPDg0?rel=0&amp;modestbranding=1" title="Segunda y tercera búsqueda" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
         </div>
 
         <div class="section-banner" data-i18n="banner2">SAR APP GESTION — HERRAMIENTA COMPLETA DE GESTIÓN DE CASOS</div>
