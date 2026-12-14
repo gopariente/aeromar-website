@@ -168,8 +168,8 @@ function aplicarIdioma(lang) {
     if (labelEl) labelEl.textContent = (lang === 'es') ? 'EN' : 'ES';
     try { localStorage.setItem('aeromar_lang', lang); } catch (e) {}
     const params = new URLSearchParams(window.location.search);
-    params.set('lang', lang);
-    window.history.replaceState({}, '', window.location.pathname + '?' + params.toString() + window.location.hash);
+    if (lang === 'es') params.delete('lang'); else params.set('lang', lang);
+    window.history.replaceState({}, '', window.location.pathname + (params.toString() ? '?' + params.toString() : '') + window.location.hash);
 }
 function toggleIdioma() {
     aplicarIdioma(document.documentElement.lang === 'en' ? 'es' : 'en');
